@@ -18,6 +18,9 @@ dependencies = [
 [tool.setuptools.packages.find]
 where = ["src"]
 
+[tool.setuptools.package-data]
+assistant_core = ["prompts/*.txt"]
+
 [project.optional-dependencies]
 ui = ["streamlit>=1.39,<2"]
 
