@@ -1,7 +1,7 @@
 import logging
 
 from assistant_core.errors import InvalidRequest, ProviderError
-from assistant_core.guard import PRIVATE_REPLY, INJECTION_REPLY, is_private_request, is_injection
+from assistant_core.guard import INJECTION_REPLY, PRIVATE_REPLY, is_injection, is_private_request
 from assistant_core.models import Intent, Message, Response, Source
 from assistant_core.responder import TemplateResponder
 from assistant_core.router import route
